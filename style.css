@@ -81,6 +81,19 @@ body {
     left: 40px;
 }
 
+#website-drawer {
+    top: 8px;
+    left: 50%;
+    width: 460px;
+    height: 180px;
+    margin-left: -230px;
+    transform: translateY(-100%);
+}
+
+.stage.open-website #website-drawer {
+    transform: translateY(-100%);
+}
+
 #photo {
     top: 280px;
     left: 40px;
@@ -99,4 +112,15 @@ body {
 #song {
     top: 280px;
     left: 560px;
+}
+
+.stage,
+.drawer {
+    transition: transform 0.6s;
+    transition: transform 0.6s 0.4s;
+}
+
+.stage.open-website {
+    transform: translateY(100px);
+    transition: transform 0.6s 0.4s;
 }
